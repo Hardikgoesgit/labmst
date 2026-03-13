@@ -1,0 +1,78 @@
+.app {
+  min-height: 100vh;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #111827;
+}
+
+.app-header p {
+  margin: 0.5rem 0 0;
+  color: #6b7280;
+}
+
+.users-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.user-card {
+  background-color: #8b5e3c;
+  border: 1px solid #6f4a2e;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(17, 24, 39, 0.14);
+}
+
+.user-card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #fff4e6;
+}
+
+.user-card p {
+  margin: 0;
+  color: #f5dfc8;
+  word-break: break-word;
+}
+
+.status-message {
+  margin: 1rem 0;
+  text-align: center;
+  color: #374151;
+}
+
+.error-message {
+  color: #b91c1c;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: 2rem 0.8rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.7rem;
+  }
+}
